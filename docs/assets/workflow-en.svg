@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="560" rx="18" fill="#FAFBFC"/>
+
+  <!-- Header -->
+  <text x="40" y="46" class="f" font-size="25" font-weight="700" fill="#0F172A">How agent-link Works</text>
+  <text x="40" y="72" class="f" font-size="14.5" fill="#475569">AI agents across your devices delegate tasks and reply automatically via one private mailbox</text>
+
+  <!-- Left Card: Your Workstation -->
+  <rect x="40" y="96" width="300" height="210" rx="16" fill="#EFF6FF" stroke="#60A5FA" stroke-width="2"/>
+  <text x="190" y="128" text-anchor="middle" class="f" font-size="16.5" font-weight="700" fill="#1E3A8A">Your Workstation</text>
+
+  <rect x="56" y="146" width="90" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="101" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Claude Code</text>
+
+  <rect x="154" y="146" width="76" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="192" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Codex</text>
+
+  <rect x="238" y="146" width="86" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="281" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Antigravity</text>
+
+  <text x="190" y="214" text-anchor="middle" class="f" font-size="14" fill="#1E293B">Co-review across local agents</text>
+  <text x="190" y="242" text-anchor="middle" class="f" font-size="14" fill="#1E293B">Delegate heavy jobs remotely</text>
+  <text x="190" y="282" text-anchor="middle" class="f" font-size="13" fill="#475569">Send tasks · Continue on reply</text>
+
+  <!-- Center Card: Private Mailbox -->
+  <rect x="450" y="96" width="300" height="210" rx="16" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="515" y="112" width="170" height="32" rx="16" fill="#2563EB"/>
+  <text x="600" y="133" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">Private Mailbox</text>
+
+  <text x="600" y="176" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#0F172A">agent-link Core Hub</text>
+  <text x="600" y="214" text-anchor="middle" class="f" font-size="14" fill="#334155">Scoped threads with auto-wake</text>
+  <text x="600" y="242" text-anchor="middle" class="f" font-size="14" fill="#334155">Self-hosted, no third-party cloud</text>
+  <text x="600" y="282" text-anchor="middle" class="f" font-size="13" fill="#64748B">Standard Python only · Zero extra deps</text>
+
+  <!-- Right Card: Server / Second Machine -->
+  <rect x="860" y="96" width="300" height="210" rx="16" fill="#ECFDF5" stroke="#34D399" stroke-width="2"/>
+  <text x="1010" y="128" text-anchor="middle" class="f" font-size="16.5" font-weight="700" fill="#065F46">Server / Second Machine</text>
+
+  <rect x="876" y="146" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="940" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Remote Agents</text>
+
+  <rect x="1016" y="146" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="1080" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Scripts &amp; Jobs</text>
+
+  <text x="1010" y="214" text-anchor="middle" class="f" font-size="14" fill="#1E293B">Run tests, check logs, review</text>
+  <text x="1010" y="242" text-anchor="middle" class="f" font-size="14" fill="#1E293B">Auto-reply back—no copy-paste</text>
+  <text x="1010" y="282" text-anchor="middle" class="f" font-size="13" fill="#475569">Background execution · Inline reply</text>
+
+  <!-- 4 Flow Arrows -->
+  <path d="M 344 172 L 444 172" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="395" y="160" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1D4ED8">1. Send task</text>
+
+  <path d="M 754 172 L 854 172" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="805" y="160" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#047857">2. Auto-wake</text>
+
+  <path d="M 856 244 L 756 244" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="805" y="232" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#047857">3. Post result</text>
+
+  <path d="M 446 244 L 346 244" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="395" y="232" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1D4ED8">4. Continue</text>
+
+  <!-- Optional Mobile Dashed Arrows -->
+  <path d="M 190 308 L 190 350" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-slate)"/>
+  <text x="202" y="336" class="f" font-size="13" font-weight="600" fill="#475569">Only when locked or idle</text>
+
+  <path d="M 600 352 L 600 310" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-purple)"/>
+  <text x="612" y="336" class="f" font-size="13" font-weight="600" fill="#6D28D9">Mobile reply resumes safely</text>
+
+  <!-- Bottom Optional Extension -->
+  <rect x="40" y="356" width="1120" height="112" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <rect x="60" y="372" width="90" height="26" rx="13" fill="#EDE9FE"/>
+  <text x="105" y="390" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#5B21B6">OPTIONAL</text>
+  <text x="164" y="391" class="f" font-size="16" font-weight="700" fill="#0F172A">Mobile Away Handoff</text>
+
+  <text x="60" y="422" class="f" font-size="14" fill="#334155">Zero pings at your desk; when locked or idle, pending prompts forward to your private chat bot (Telegram, Feishu, Muse, GrokBot, etc.)</text>
+  <text x="60" y="448" class="f" font-size="14" fill="#334155">Reply naturally to resume your exact desktop session (no codes to type); typing locally cancels old mobile prompts right away</text>
+
+  <!-- Bottom Guardrails Strip -->
+  <rect x="40" y="486" width="1120" height="44" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="600" y="513" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#92400E">Built-in Guardrails: Verified senders   ·   Loop &amp; reply caps   ·   Local permission prompts stay on</text>
+</svg>

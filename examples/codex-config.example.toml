@@ -1,0 +1,6 @@
+# ~/.codex/config.toml example
+# Make sure away-notify-claude-codex.sh is executable (chmod +x).
+
+[mcp_servers.agent-link]
+command = "/Users/me/agent-link/bin/agent-link"
+args = ["--as", "laptop-codex", "mcp"]

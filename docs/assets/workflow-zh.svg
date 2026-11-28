@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <defs>
+    <style>
+      .f { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <!-- 画板背景 -->
+  <rect width="1200" height="560" rx="18" fill="#FAFBFC"/>
+
+  <!-- 顶部标题 -->
+  <text x="40" y="46" class="f" font-size="25" font-weight="700" fill="#0F172A">agent-link 工作原理</text>
+  <text x="40" y="72" class="f" font-size="14.5" fill="#475569">让不同设备上的 AI 助手，通过自建私有信箱互相派活、自动回信</text>
+
+  <!-- 左卡：你的主力电脑 -->
+  <rect x="40" y="96" width="300" height="210" rx="16" fill="#EFF6FF" stroke="#60A5FA" stroke-width="2"/>
+  <text x="190" y="128" text-anchor="middle" class="f" font-size="16.5" font-weight="700" fill="#1E3A8A">你的主力电脑</text>
+
+  <rect x="56" y="146" width="90" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="101" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Claude Code</text>
+
+  <rect x="154" y="146" width="76" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="192" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Codex</text>
+
+  <rect x="238" y="146" width="86" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="281" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">Antigravity</text>
+
+  <text x="190" y="214" text-anchor="middle" class="f" font-size="14" fill="#1E293B">同机多助手互相评审</text>
+  <text x="190" y="242" text-anchor="middle" class="f" font-size="14" fill="#1E293B">把耗时任务派给远程机器</text>
+  <text x="190" y="282" text-anchor="middle" class="f" font-size="13" fill="#475569">随时发任务 · 收到结果继续干</text>
+
+  <!-- 中卡：自建私有信箱（视觉焦点） -->
+  <rect x="450" y="96" width="300" height="210" rx="16" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="515" y="112" width="170" height="32" rx="16" fill="#2563EB"/>
+  <text x="600" y="133" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">自建私有信箱</text>
+
+  <text x="600" y="176" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#0F172A">agent-link 核心中枢</text>
+  <text x="600" y="214" text-anchor="middle" class="f" font-size="14" fill="#334155">按任务单线投递，自动唤醒对方</text>
+  <text x="600" y="242" text-anchor="middle" class="f" font-size="14" fill="#334155">跑在自己设备或私网，不经云端</text>
+  <text x="600" y="282" text-anchor="middle" class="f" font-size="13" fill="#64748B">仅用系统自带 Python，零额外依赖</text>
+
+  <!-- 右卡：服务器 / 另一台电脑 -->
+  <rect x="860" y="96" width="300" height="210" rx="16" fill="#ECFDF5" stroke="#34D399" stroke-width="2"/>
+  <text x="1010" y="128" text-anchor="middle" class="f" font-size="16.5" font-weight="700" fill="#065F46">服务器 / 另一台电脑</text>
+
+  <rect x="876" y="146" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="940" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">远程 AI 助手</text>
+
+  <rect x="1016" y="146" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="1080" y="167" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0F172A">测试与运维脚本</text>
+
+  <text x="1010" y="214" text-anchor="middle" class="f" font-size="14" fill="#1E293B">自动跑测试、查日志、审代码</text>
+  <text x="1010" y="242" text-anchor="middle" class="f" font-size="14" fill="#1E293B">干完自动回信，告别手动复制</text>
+  <text x="1010" y="282" text-anchor="middle" class="f" font-size="13" fill="#475569">后台静默接单，结果原路返回</text>
+
+  <!-- 主干 4 步流程箭头 -->
+  <path d="M 344 172 L 444 172" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="395" y="160" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1D4ED8">① 发出任务</text>
+
+  <path d="M 754 172 L 854 172" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="805" y="160" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#047857">② 自动唤醒</text>
+
+  <path d="M 856 244 L 756 244" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="805" y="232" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#047857">③ 寄回结果</text>
+
+  <path d="M 446 244 L 346 244" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="395" y="232" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1D4ED8">④ 继续干活</text>
+
+  <!-- 可选扩展触发虚线箭头 -->
+  <path d="M 190 308 L 190 350" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-slate)"/>
+  <text x="202" y="336" class="f" font-size="13" font-weight="600" fill="#475569">仅在锁屏 / 离席时通知</text>
+
+  <path d="M 600 352 L 600 310" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-purple)"/>
+  <text x="612" y="336" class="f" font-size="13" font-weight="600" fill="#6D28D9">手机回复后安全续回原对话</text>
+
+  <!-- 底部可选扩展卡片 -->
+  <rect x="40" y="356" width="1120" height="112" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <rect x="60" y="372" width="84" height="26" rx="13" fill="#EDE9FE"/>
+  <text x="102" y="390" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#5B21B6">可选扩展</text>
+  <text x="158" y="391" class="f" font-size="16" font-weight="700" fill="#0F172A">离席手机续聊</text>
+
+  <text x="60" y="422" class="f" font-size="14" fill="#334155">坐在电脑前手机零打扰；锁屏或离开座位时，自动把待确认消息转给你的私人聊天机器人（飞书 / Telegram / Muse / GrokBot 等）</text>
+  <text x="60" y="448" class="f" font-size="14" fill="#334155">手机像平时一样回一句即可安全续聊原对话（不用手输任何验证码）；回到电脑打字后旧提醒自动作废</text>
+
+  <!-- 底部安全护栏条 -->
+  <rect x="40" y="486" width="1120" height="44" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="600" y="513" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#92400E">默认安全护栏：独立身份防冒充   ·   次数封顶防死循环   ·   高危操作仍需本机确认</text>
+</svg>

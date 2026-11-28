@@ -1,0 +1,48 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/bin/agent-link --as laptop-claude hook"
+          },
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-claude-codex.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-claude-codex.sh"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-claude-codex.sh"
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-claude-codex.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

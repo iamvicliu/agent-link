@@ -1,0 +1,15 @@
+[Unit]
+Description=agent-link shared mailbox server
+After=network.target
+
+[Service]
+Type=simple
+User=dev
+WorkingDirectory=/home/dev/agent-link
+Environment=AGENT_LINK_ADMIN_SHA256=REPLACE_WITH_SHA256_FROM_INIT_ADMIN
+ExecStart=/home/dev/agent-link/bin/agent-link serve --host 127.0.0.1 --port 13439 --db /home/dev/.config/agent-link/mail.db
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

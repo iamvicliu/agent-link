@@ -1,0 +1,46 @@
+{
+  "hooks": {
+    "PreInvocation": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-antigravity.sh --event PreInvocation"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-antigravity.sh --event Stop"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "ask_question",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-antigravity.sh --event PreToolUse"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "ask_question",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/me/agent-link/hooks/away-notify-antigravity.sh --event PostToolUse"
+          }
+        ]
+      }
+    ]
+  }
+}

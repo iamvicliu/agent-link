@@ -1,0 +1,40 @@
+{
+  "laptop-claude": {
+    "type": "claude",
+    "bin": "claude",
+    "ticket_only": true,
+    "ticket_resume": true,
+    "ticket_allowed_senders": ["bot-relay"],
+    "timeout": 900
+  },
+  "laptop-codex": {
+    "type": "codex",
+    "bin": "codex",
+    "ticket_only": true,
+    "ticket_resume": true,
+    "ticket_allowed_senders": ["bot-relay"],
+    "timeout": 900
+  },
+  "laptop-agy": {
+    "type": "agy",
+    "bin": "agy",
+    "ticket_only": true,
+    "ticket_resume": true,
+    "ticket_allowed_senders": ["bot-relay"],
+    "verify_summaries_db": true,
+    "print_timeout": "300s",
+    "timeout": 600
+  },
+  "server-codex": {
+    "type": "codex",
+    "bin": "codex",
+    "ticket_only": false,
+    "cwd": "/Users/demo/workspace",
+    "timeout": 900
+  },
+  "ops-webhook": {
+    "type": "webhook",
+    "url": "https://example.com/agent-link/inbox",
+    "timeout": 30
+  }
+}

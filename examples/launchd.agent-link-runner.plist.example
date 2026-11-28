@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.agent-link-runner</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/me/agent-link/bin/agent-link</string>
+    <string>runner</string>
+    <string>--config</string>
+    <string>/Users/me/.config/agent-link/runner.json</string>
+    <string>--log</string>
+    <string>/Users/me/.config/agent-link/runner.log</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+</dict>
+</plist>
